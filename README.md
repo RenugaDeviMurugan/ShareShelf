@@ -93,3 +93,14 @@ Open the local frontend URL shown by Vite in your browser.
 ---
 
 **ShareShelf – Share More. Waste Less. Build Community.**
+
+## Application Screenshots
+
+### 1. Homepage
+![ShareShelf Homepage](screenshots/homepage.png)
+
+### 2. Browse Items
+![Browse Shared Items](screenshots/browse.png)
+
+### 3. Owner Dashboard
+![Owner Dashboard](screenshots/owner-dashboard.png)
